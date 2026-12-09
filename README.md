@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `lacquer` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # lacquer
 
 **Jinja2 template autoescaping on — reflected XSS in one line of template proven blocked both ways in CI.**
